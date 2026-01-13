@@ -1,0 +1,42 @@
+Company Color Palette
+=====================
+
+Primary Blue-Gray Scale:
+
+50  - #F8FBFC (very light, almost white blue-gray)
+100 - #F1F6F9 (light blue-gray)
+200 - #E2EAF0 (slightly darker light blue-gray)
+300 - #CAD9E2 (pale blue-gray)
+400 - #90A8B9 (medium-light blue-gray)
+500 - #627B8E (medium blue-gray)
+600 - #455B6C (medium-dark blue-gray)
+700 - #314758 (dark blue-gray)
+800 - #1D2E3D (very dark blue-gray)
+900 - #0F1C2B (deep, almost black blue)
+950 - #020A18 (darkest shade, very deep rich blue)
+
+Quick Copy Format:
+-----------------
+#F8FBFC
+#F1F6F9
+#E2EAF0
+#CAD9E2
+#90A8B9
+#627B8E
+#455B6C
+#314758
+#1D2E3D
+#0F1C2B
+#020A18
+
+Current Email Template Colors:
+-------------------------------
+Background Dark: #0b1220
+Background White: #ffffff
+Text Dark: #111827
+Text Light: #ffffff
+Text Gray: #9ca3af
+Text Dark Gray: #6b7280
+Border Light: #e5e7eb
+Border Dark: #1f2937
+Divider: #374151
